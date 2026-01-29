@@ -444,6 +444,7 @@ additional step for development and choosing the best road for the emergency and
 
 ## Author
 
-- [A Devipriya](https://github.com/Devipriya1921), Bachelor of Engineering in Electronics and Communication Engineering, Cambridge Institute of Technology, Bangalore
+- [Aditya Aryan]([https://github.com/Devipriya1921](https://github.com/adityaryan29)), Bachelor of Technology in Electronics and Communication Engineering, Birla Institute of Technology(BIT), Mesra
 
     
+
